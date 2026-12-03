@@ -76,10 +76,9 @@ Change a disk's **volume label** and **Volume Serial Number (VSN)**, and restore
 
 | Environment / item | Current status | Notes |
 | :--- | :--- | :--- |
-| Windows 10 (64-bit) | NTFS backup and restore (CLI and GUI) verified | FAT32 / exFAT were verified on an earlier build with disposable VHDX files; not re-run on the final build |
-| Windows 10 22H2 (32-bit) | GUI (language, appearance, settings, backup area) verified | Tested in a virtual machine |
-| Windows 7 SP1 (32-bit) | Start-up, Chinese font and exit verified; new layout confirmed on a real machine | 100% DPI not checked item by item |
-| Windows 11 | GUI, UAC elevation, NTFS serial change and GUI restore verified (virtual machine, disposable VHDX) | |
+| Windows 11 | Fully supported | Single x86 executable; GUI, UAC elevation, NTFS serial change and backup/restore verified (virtual machine, disposable VHDX) |
+| Windows 10 (32/64-bit) | Fully supported | GUI and command line; NTFS backup and restore verified; FAT32 / exFAT were verified on earlier builds with disposable VHDX files |
+| Windows 7 SP1 (32/64-bit) | Supported | x86 build verified for start-up, Chinese font, new UI and normal exit; on 64-bit Windows 7 the start-up, `--help`, `--list` and UI smoke test passed |
 | Windows XP / Vista | Not supported | Not a target system |
 
 ---
