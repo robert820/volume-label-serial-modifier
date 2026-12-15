@@ -11,9 +11,9 @@ licensed under the same terms.
 - Do not add dependencies or bundled assets without a license that is OSI-approved and GPL-3.0 compatible; list them in
   `THIRD_PARTY_NOTICES.md`.
 
-## Review and release roles (code signing)
+## Review and release roles
 
 - **Authors**: maintainers who may push to `main`.
 - **Reviewers**: every change from a non-maintainer needs a maintainer's review before merge.
-- **Approvers**: each signing request is approved manually by a maintainer. Current maintainer: @robert820.
-- Maintainers must use multi-factor authentication on GitHub and SignPath.
+- **Approvers**: each release is approved manually by a maintainer. Current maintainer: @robert820.
+- Maintainers must use multi-factor authentication on GitHub.

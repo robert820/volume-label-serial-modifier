@@ -15,4 +15,4 @@ caused by misuse are handled as normal bugs, not vulnerabilities.
 
 ## Release integrity
 
-Release assets list a SHA-256. See the "Code signing policy" section of the README for the current signing status.
+Release assets list a SHA-256. Releases are currently unsigned; see the "Code signing policy" section of the README.
