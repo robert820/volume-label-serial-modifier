@@ -41,14 +41,14 @@
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| `volume_label_serial_modifier.exe` | `7.23 MB` | [VirusTotal](https://www.virustotal.com/gui/file/fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5) |
+| `VolumeLabelSerialModifier.exe` | `7.23 MB` | [VirusTotal](https://www.virustotal.com/gui/file/fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5) |
 
 <details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
 
 `fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5`
 
 ```powershell
-certutil -hashfile volume_label_serial_modifier.exe SHA256
+certutil -hashfile VolumeLabelSerialModifier.exe SHA256
 ```
 
 </details>
