@@ -43,14 +43,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `VolumeLabelSerialModifier.exe` | `7.23 MB` | [VirusTotal](https://www.virustotal.com/gui/file/fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5) |
+| `VolumeLabelSerialModifier-v1.0.0.exe` | `7.23 MB` | [VirusTotal](https://www.virustotal.com/gui/file/fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
 `fb067ce37cf90701341e9eaa734d39a4cf48aa4f66f87981caa5d52f5344aaa5`
 
 ```powershell
-certutil -hashfile VolumeLabelSerialModifier.exe SHA256
+certutil -hashfile VolumeLabelSerialModifier-v1.0.0.exe SHA256
 ```
 
 </details>
